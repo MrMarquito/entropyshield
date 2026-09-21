@@ -1,0 +1,11 @@
+[
+  {
+    "label": "Mock upstream",  "command": "uvicorn mock_upstream:app --port 9000", "use_new_terminal": true
+  },
+  {
+    "label": "EntropyShield",  "command": "uvicorn proxy:app --port 8000 --reload", "use_new_terminal": true
+  },
+  {
+    "label": "Benchmark",  "command": "python bench.py", "use_new_terminal": true
+  }
+]
