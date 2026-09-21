@@ -70,7 +70,7 @@ The dashboard feed is decoupled from request handling: events go into a queue, a
 You need **Python 3.12+** and **Git**.
 
 ```powershell
-git clone <your-repo-url>
+git clone https://github.com/MrMarquito/entropyshield.git
 cd entropyshield
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
